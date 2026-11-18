@@ -1,9 +1,8 @@
 # Public GPU trace and reliability dataset catalog
 
-This catalog lists **35 publicly accessible candidate artifacts** found during our GPU reliability dataset audit. It is a discussion index, not a claim that all 35 are continuous GPU telemetry datasets or contain validated GPU failures. No raw datasets are redistributed here.
+This catalog lists **35 publicly accessible candidate artifacts** found during our GPU reliability dataset audit.
 
-The machine-readable catalog is [`datasets.csv`](datasets.csv). It records the source, reported release size, GPU count or scope, time span and cadence, time-series features, error or failure labels, workload information, topology, and the official download or landing page. `NR` means the public source or our audit did not establish a defensible value; it does **not** mean zero. Counts from a paper's study are identified as such and are not presented as the size of the public artifact.
-
+The machine-readable catalog is [`datasets.csv`](datasets.csv). It records the source, reported release size, GPU count or scope, time span and cadence, time-series features, error or failure labels, workload information, topology, and the official download or landing page. 
 ## Reading the catalog
 
 | Field | Meaning |
